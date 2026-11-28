@@ -1,37 +1,62 @@
-/* style.css */
-
-#social-media {
- background: #2f3550;
+body {
+ font-family: "Open sans", sans-serif;
+ background-color: rgb(26, 25, 25);
 }
 
-.m-heading{
- font-weight: 700;
- margin-top: 6px;
+#container{
+ width: 1000px;
+ height: 550px;
+ background-image: linear-gradient(135deg, rgba(0,0,0,0.3,), rgba(0,0,0, 0.3) ), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRfdULsDzslefpRxKx0h_-yy1zvnb4GriJSknUT5jX0uCyDOS2jcds9ymA&s=10);
+ margin: 20px auto;
 }
 
-.media_link {
- border: 2px solid #f2a900;
- border-radius: 4px;
- padding: 14px 18px;
- margin-right: 18px;
- background: transparent;
- text-align: left;
+#calculator{
+ width: 320px;
+ height: 520px;
+ background-color: #060136f4;
+ margin: 0 auto;
+ top: 20px;
+ position: relative;
+ border-radius: 5px;
+ box-shadow: 4px 8px 0 rgba(23, 22, 22, 0.218), 6px 20px 0 rgba(0,0,0, 0.19);
+}
+
+#result {
+ height: 120px;
+}
+ 
+#keyboard{
+ height: 120px;
+}
+
+.operator, .number, .empty {
+ width: 50px;
+ height: 50px;
+ margin: 15px;
+ float: left;
+ border-radius: 50%;
+ border-width: 0;
+ font-weight: bold;
+ font-size: 15px;
+}
+
+.number, .empty{
+ background-color: #9bd2f6da;
+}
+
+.number, .operator{
+ cursor: pointer;
+}
+
+.operator.active, .number.active{
+ font-size: 13px;
+}
+
+.operator:focus, .number:focus, .empty:focus {
+ outline: 0;
 }
 
 
-.row.pt-5{
- gap: 18px;
-}
 
-.media_link h3{
- font-size: 16px;
- font-weight: 600;
-}
 
-.media_link i{
- font-size: 22px;
-}
 
-.media_link.bg-warning {
- border: 2px solid #2f3550;
-}
