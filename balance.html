@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Balance</title>
+
+    <style>
+      :root {
+       box-sizing: border-box;
+       padding-top: env(safe-area-inset-top, 0px);
+       padding-bottom: env(safe-area-inset-bottom, 0px);
+        --paper: #908e85; 
+        --ink: #1f2a24;
+        --muted: #6d706e;
+        --line: #cfc8b8;
+        --add: #2f6b4f;
+        --add-ink: #ffffff;
+        --spend: #9c3b2e;
+        --spend-ink: #ffffff;
+        --feild: #fbf9f4;
+       }
+
+       @media(prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --paper: #1b211d;
+          --ink: #ece7da;
+          --muted: #98a39b;
+          --line: #394239;
+          --add: #5aa57f;
+          --add-ink: #0f1a14;
+          --spend: #d4776a;
+          --spend-ink: #220d09;
+          --feild: #232b26;
+         }
+        }
+
+        :root[data-theme="dark"] {
+          --paper: #1b211d;
+          --ink: #ece7da;
+          --muted: #98a39b;
+          --line: #394239;
+          --add: #5aa57f;
+          --add-ink: #0f1a14;
+          --spend: #d4776a;
+          --spend-ink: #220d09;
+          --feild: #232b26;
+        }
+        *,*::before,*::after{box-sizing:inherit}
+        html,body{
+          margin:0;min-height:100%;
+        }
+        body{
+          background:var(--paper);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;display:flex;justify-content:center;
+        }
+        main{
+          width:100%;max-width:26rem;padding:2.5rem 1.5rem 3rem;display:flex;
+          flex-direction:column;gap:2rem;
+        }
+        .balance{
+          border-bottom:2px solid var(--ink);padding-bottom:1.25rem;
+        }
+        .balance p{
+          margin:0 0 .5rem;color:var(--muted);font-size:1rem;
+        }
+        #balance{
+          font-size:clamp(3rem,16vw,4.5rem);line-height:1;
+          font-weight:700;font-variant-numeric:tabular-nums;word-break:break-all;
+        }
+        label{
+          display:block;margin-bottom:.5rem;color:var(--muted);
+        }
+        input{
+          width:100%;font:inherit;font-size:1.75rem;
+          padding:.75rem 1rem;
+          background:var(--field);
+          color:var(--ink);
+          border:1px solid var(--line);border-radius:6px;font-variant-numeric:tabular-nums;
+        }
+        input:focus-visible,button:focus-visible{
+          outline:3px solid var(--ink);outline-offset:2px;
+        }
+        .row{
+          display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1rem;
+        }
+        button{
+          font:inherit;
+          font-size:1.2rem;
+          font-weight:700;
+          padding:1rem .5rem;
+          border:0;border-radius:6px;cursor:pointer;
+        }
+        #add{
+          background:var(--add);color:var(--add-ink)}
+        #spend{background:var(--spend);color:var(--spend-ink)}
+
+
+
+      button:active {
+        transform: translateY(1px);
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="balance">
+        <p>Balance</p>
+        <div id="balance">0.00</div>
+      </section>
+      <section>
+        <label for="amount"> Amount </label>
+        <input
+          id="amount"
+          type="number"
+          inputmode="decimal"
+          autocomplete="off"
+          placeholder="0.00"
+        />
+        <div class="row">
+          <button id="add" type="button">Add Money</button>
+          <button id="spend" type="button">Spend</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
