@@ -1,6 +1,6 @@
 body {
  font-family: "Open sans", sans-serif;
- background-color: rgb(26, 25, 25);
+ background-color: rgb(100, 4, 132);
 }
 
 #container{
@@ -8,6 +8,15 @@ body {
  height: 550px;
  background-image: linear-gradient(135deg, rgba(0,0,0,0.3,), rgba(0,0,0, 0.3) ), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRfdULsDzslefpRxKx0h_-yy1zvnb4GriJSknUT5jX0uCyDOS2jcds9ymA&s=10);
  margin: 20px auto;
+}
+
+#result{
+ width: 320px;
+ height: 80px;
+ background-color: #ded9e3f4;
+ margin: 0 auto;
+ position: relative;
+ border-radius: 5px;
 }
 
 #calculator{
@@ -41,7 +50,7 @@ body {
 }
 
 .number, .empty{
- background-color: #9bd2f6da;
+ background-color: #9bf69eda;
 }
 
 .number, .operator{
@@ -54,6 +63,10 @@ body {
 
 .operator:focus, .number:focus, .empty:focus {
  outline: 0;
+}
+
+.operator{
+ background-color: #b9e704;
 }
 
 
