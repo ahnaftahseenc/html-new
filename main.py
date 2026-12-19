@@ -1,30 +1,6 @@
-# string
+# python program to print the multiplicatiions tbale of 23 from 1 to 10
+# loop from 1 to 10
 
-city = "New York"
-color = "blue"
-
-# numbers => whole numbers and decimal numbers
-# whole numbers => integers
-marks = 83
-
-# decimal numbers => float
-temperature = 56.71
-
-#booleans 
-is_raining = True
-is_writing = False
-
-
-#comparison operators => bool
-print(3 == 3) 
-print(3 == 5)
-print(6 > 2)
-print(1 < 0)
-print(14 >= 14)
-print(10 <= 20)
-
-
-# string operations
-#concatenation
-
-
+for i in range(1, 11):
+    #print the multiplication table of 23 by i
+    print(f"23 x {i} = {23*i}")
